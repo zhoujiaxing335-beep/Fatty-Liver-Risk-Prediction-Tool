@@ -1,0 +1,12 @@
+{
+  "best_model_name": "CatBoost",
+  "optimal_threshold": 0.566095,
+  "candidate_features": [
+    "age",
+    "sex",
+    "bmi",
+    "tg",
+    "pasi"
+  ],
+  "target": "Outcome"
+}
