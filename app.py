@@ -21,6 +21,9 @@ st.markdown("---")
 @st.cache_resource(show_spinner="Loading model resources...")
 def load_all_resources():
     try:
+        from sklearn.impute import SimpleImputer
+        if not hasattr(SimpleImputer, '_fill_dtype'):
+            SimpleImputer._fill_dtype = None
         # 1. Load core model pipeline (final_pipeline.pkl)
         pipeline = joblib.load("final_pipeline.pkl")
 
